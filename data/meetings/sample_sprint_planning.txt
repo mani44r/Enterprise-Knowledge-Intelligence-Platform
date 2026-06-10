@@ -1,0 +1,38 @@
+# Engineering Team Sprint Planning - June 10, 2026
+
+Participants: Alice (Tech Lead), Bob (Backend), Carol (Frontend), Dave (DevOps)
+
+## Agenda
+1. Review sprint 12 progress
+2. Plan sprint 13 features
+3. Architecture decisions
+
+## Discussion
+
+Alice: Let's review what we completed in sprint 12. We finished the user authentication module and deployed the staging environment.
+
+Bob: The auth module uses JWT tokens with refresh token rotation. I implemented it in the auth/ directory with middleware in middleware/auth.py.
+
+Carol: Frontend login flow is complete. We use React Context for auth state management.
+
+Dave: Staging is live on our internal server. CI/CD pipeline runs on every push to develop branch.
+
+## Decisions
+
+1. DECIDED: We will use FastAPI instead of Flask for the new API service.
+   Rationale: Better async support, automatic OpenAPI documentation, and Pydantic validation.
+
+2. DECIDED: Database will be PostgreSQL for production, SQLite for local development.
+
+3. DECIDED: We will adopt a monorepo structure for the next quarter.
+
+## Action Items
+
+1. Bob - Complete API documentation by June 15
+2. Carol - Implement dark mode toggle by June 18
+3. Dave - Set up monitoring dashboards by June 20
+4. Alice - Write architecture decision record for FastAPI choice by June 12
+5. Bob - Migrate authentication tests to pytest by June 17
+
+## Next Meeting
+June 17, 2026 - Sprint 13 Review

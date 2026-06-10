@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Database
+database/*.db
+database/qdrant_data/
+
+# Data uploads
+data/documents/*
+!data/documents/.gitkeep
+!data/documents/sample_onboarding_guide.md
+data/meetings/*
+!data/meetings/.gitkeep
+!data/meetings/sample_sprint_planning.txt
+data/repos/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
