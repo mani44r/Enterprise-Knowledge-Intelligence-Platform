@@ -2,7 +2,6 @@
 
 **Enterprise Knowledge Intelligence Platform** — an AI Operating System that understands company documents, GitHub repositories, meeting transcripts, and organizational memory.
 
-Built for resume and placement portfolios as a production-quality student project running entirely locally.
 
 ---
 
